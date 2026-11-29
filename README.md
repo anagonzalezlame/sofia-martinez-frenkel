@@ -14,4 +14,4 @@ Cada push a `main` vuelve a publicar el sitio.
 
 ## Pendientes de contenido
 
-Los textos entre corchetes (`[AÑO]`, `[Espacio, ciudad]`, `[Breve descripción…]`, `[FOTOGRAMA DE LA OBRA]`, `[Instagram]`) son datos que falta confirmar con Sofía antes de publicar.
+Los textos entre corchetes (`[AÑO]`, `[Espacio, ciudad]`, `[Breve descripción…]`, `[FOTOGRAMA DE LA OBRA]`) son datos que falta confirmar con Sofía antes de publicar.
